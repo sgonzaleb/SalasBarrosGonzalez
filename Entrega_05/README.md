@@ -1,7 +1,7 @@
 # Entrega 05 — Webstory (Versión preliminar)
 
 ## Titular del reportaje
-el 9 en instagram
+El 9 en instagram
 ¿Rendimiento o competencia de popularidad?
 
 ## Resumen del reportaje
