@@ -6,4 +6,6 @@ También mejoramos la introducción como punto fuerte, para que desde el minuto 
 
 La estética fue un cambio profundo a su vez en esta entrega. Antes la página era suficiente, ahora quedó mucho más personalizada, con un fondo a detalle, personajes más reconocibles y con cinemáticas distintas. Arreglos en los bordes de textos, cambio de ciertos colores secundarios, tipografía, etc. Está todo un poco más especificado en diseño.
 
+Agregamos un bloque extra para que la gente que quedo interesada pueda conocer más, es algo opcional que hicimos porque el tema no entra directamente a la big six, pero es un caso que complementa nuestra hipótesis desde un ángulo interesante.
+
 En esta entrega nos acercamos a crear una página que represente toda nuestra información y metas; hicimos una investigación que finalmente entregó frutos. El único problema fue que, al ser un tema tan complicado y con partes que entran en caracteres subjetivos, hay que tener una gran cantidad de datos para poder sustentar todo; pudimos desarrollar un cuerpo que de por sí expresa nuestro punto y lograr mostrar los sesgos que queríamos mostrar, pero claramente más datos hubieran podido cerrar mejor el trabajo.
