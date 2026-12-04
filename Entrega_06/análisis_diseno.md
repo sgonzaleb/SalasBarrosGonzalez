@@ -7,4 +7,3 @@
 
 * **Tipografía, colores y bordes:** Ajustamos las tipografías (usa Barlow Condensed y Plus Jakarta Sans en vez de roboto y Bebas Neue) cambiamos colores secundarios para mejorar el contraste y la jerarquía visual, ya no es dorado sino celeste. Corregimos los bordes de los textos para que se lean con mayor limpieza en pantalla. 
 
-F
