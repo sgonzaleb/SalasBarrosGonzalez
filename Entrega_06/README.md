@@ -19,3 +19,4 @@ Adelú: Mejoró la unión de la narrativa entre personajes y las crónicas. Reor
 Santiago: Estética d ela página, cambió el fondo, los colores, los bordes. Mejoró personajes. Agregó la sección para profundizar más, hizo el readme y diseño dentro de la carpeta.
 
 De nuevo en está entrega fue un trabajo plenamente grupal, lo más probable es que falten detalles que alguno haya hecho, pero al final todos contribuimos, estuvimos metidos, opinamos y editamos lo que el otro hacía, la confianza entre los tres fue fundamental para poder desarrollar una página lo más creativa e interesante posible.
+Link página: https://sgonzaleb.github.io/SalasBarrosGonzalez/  
